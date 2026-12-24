@@ -25,6 +25,6 @@ A 3D Unity educational/simulation project engineered with a focus on decoupled e
 
 ## Team & Responsibilities
 - **Garrate, Aey** — [Sole Programmer & Core Backend Developer]
-- **Calagues, John Bernard** — [3D Assets / Environment / Content Creation / Animation]
-- **Barce, John Isaac** — [Narrative / Dialogue / Research / 3D Assets / Documentation, Animation]
-- **Teammate 4** — [UI/UX / 2D Assets / Creative Direction / Narrative]
+- **JB** — [3D Assets / Environment / Content Creation / Animation]
+- **Joseph** — [Narrative / Dialogue / Research / 3D Assets / Documentation / Animation]
+- **Eris** — [UI/UX / 2D Assets / Creative Direction / Narrative / Documentation]
