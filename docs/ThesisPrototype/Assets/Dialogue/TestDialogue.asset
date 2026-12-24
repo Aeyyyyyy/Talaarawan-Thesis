@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 004b0589d5e167941807dffc554849de, type: 3}
+  m_Name: TestDialogue
+  m_EditorClassIdentifier: Assembly-CSharp::Dialouge
+  dialogueLines:
+  - sentence: Test
+    speakerName: NPC
+    speakerImage: {fileID: 21300000, guid: 0e454be51b1fc1e4dbfcfc0c907f548a, type: 3}
+    playerImage: {fileID: 21300000, guid: 9cb4a20fb953c4a4dbcf2e2342d5b6d9, type: 3}
+  - sentence: Test
+    speakerName: NPC
+    speakerImage: {fileID: 21300000, guid: 9cb4a20fb953c4a4dbcf2e2342d5b6d9, type: 3}
+    playerImage: {fileID: 21300000, guid: 0e454be51b1fc1e4dbfcfc0c907f548a, type: 3}
+  - sentence: Test
+    speakerName: NPC
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 0e454be51b1fc1e4dbfcfc0c907f548a, type: 3}
+  hasChoices: 0
+  choices: []

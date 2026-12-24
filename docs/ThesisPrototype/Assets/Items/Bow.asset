@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2e5dec65e597874788821f2a03f8709, type: 3}
+  m_Name: Bow
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  itemID: item_bow
+  itemName: Bow
+  itemDescription: Weapons used by Batak tribesmen and requires arrow for it to work.
+    The arrow is pulled from the bow and shoots out.
+  itemIcon: {fileID: 21300000, guid: 714111bf07fe10349a44ea85923d4e3b, type: 3}
+  maxStackAmount: 1
+  itemPrefab: {fileID: 1802857766281048658, guid: ca479eb2888557c4f9e3cbe42d349dff, type: 3}
+  canBreak: 1
+  maxDurability: 100
+  healAmount: 0
+  hungerAmount: 0
+  itemType: 7
+  cropData: {fileID: 0}
+  buildingData: {fileID: 0}
+  itemDamage: 0
+  projectileDamage: 20
+  isThrowable: 1
+  projectilePrefab: {fileID: 1787472621387367581, guid: 5b3b77f767bd1c542bfde1a98a42d3d5, type: 3}
+  launchForceMultiplier: 150
+  itemToLaunch: item_arrow

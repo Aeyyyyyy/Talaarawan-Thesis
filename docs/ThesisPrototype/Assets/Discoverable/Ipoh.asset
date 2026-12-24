@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eab36febcd7be4544a14c57174cbf036, type: 3}
+  m_Name: Ipoh
+  m_EditorClassIdentifier: Assembly-CSharp::Records
+  recordID: record_ipoh
+  recordName: Ipoh Tree (Antiaris Toxicaria)
+  recordImage: {fileID: 21300000, guid: b26a84e5edcb5a447a59b69bbdbadf01, type: 3}
+  recordDescription: "The Batak people use poison from the ipoh tree to coat their
+    blow darts. The poison is traditionally prepared by boiling the tree\u2019s sap,
+    making the darts useful for hunting."
+  recordCategory: Harvestable

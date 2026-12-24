@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 004b0589d5e167941807dffc554849de, type: 3}
+  m_Name: Night Before The moving Cutscene
+  m_EditorClassIdentifier: Assembly-CSharp::Dialouge
+  dialogueLines:
+  - sentence: Puwede ka nang magpahinga sa ngayon. Bukas, may anunsiyo akong gagawin.
+    speakerName: Pinuno
+    speakerImage: {fileID: 21300000, guid: 174abbe64e8074542a007157732ebf0f, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Sige po.
+    speakerName: Player
+    speakerImage: {fileID: 21300000, guid: 174abbe64e8074542a007157732ebf0f, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Eto na naman. Isa na namang nakakapagod na araw. Tumulong ako sa paglalagay
+      ng mga bitag sa tubig para makahuli ng pagkain para sa mga kasama ko sa tribo.
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 21300000, guid: dc19e1a867690f34fbd277a38511531a, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Kahit nakakapagod, sulit pa rin naman dahil nakakatuwang makita ang
+      malaking ngiti sa mukha ng matandang babaeng tinulungan ko kanina. Sobrang
+      nagpapasalamat din siya.
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 21300000, guid: dc19e1a867690f34fbd277a38511531a, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Teka lang, parang may naaalala ako sa matandang tinulungan ko kanina.
+      Naaalala ko si Lola.
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: d0216fda0d489a54c8f0e694825d3b4e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: "Lola\u2026 Huhuhu\u2026 Miss na kita. Dapat matagal na akong dumalaw
+      sa inyo, noong bago pa lang kayo kinuha ng Diyos\u2026 Huhuhu..."
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 54cdde5c4be787943bbba97e81a94875, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: d0216fda0d489a54c8f0e694825d3b4e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: "Kung hindi lang sana ako puro palusot na mainit at marumi sa Pilipinas,
+      nakadalaw sana ako\u2026"
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 54cdde5c4be787943bbba97e81a94875, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: d0216fda0d489a54c8f0e694825d3b4e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Kamusta ka {Playername}. Ako ang nagdala sa iyo sa nakaraan upang malaman
+      mo ang iyong pinanggalingang kultura na hindi mo inintindi at nirespeto na
+      naging dahilan kung bakit di mo nabisita ang iyong Lola.
+    speakerName: Talaarawan
+    speakerImage: {fileID: 21300000, guid: 38f67022bb48d5647b9a655b46c6846d, type: 3}
+    playerImage: {fileID: 21300000, guid: 54cdde5c4be787943bbba97e81a94875, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: d0216fda0d489a54c8f0e694825d3b4e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Lahat ng ito ay para lang turuan ako ng isang leksyon?
+    speakerName: Player
+    speakerImage: {fileID: 21300000, guid: 38f67022bb48d5647b9a655b46c6846d, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: d0216fda0d489a54c8f0e694825d3b4e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Hindi lang ito isang leksyon, kundi isang pagkakataon. Isang pagkakataon
+      para malaman mo ang tunay na halaga ng mga bagay na binaliwala mo.
+    speakerName: Talaarawan
+    speakerImage: {fileID: 21300000, guid: 38f67022bb48d5647b9a655b46c6846d, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: d0216fda0d489a54c8f0e694825d3b4e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Matagal na akong pinagpapasahan sa inyong pamilya. Hindi lang ikaw
+      ang naturuan ko ng leksyon. At ngayon, mukhang natutunan mo na nga ang aking
+      leksyon at puwede na kitang ibalik sa iyong panahon.
+    speakerName: Talaarawan
+    speakerImage: {fileID: 21300000, guid: 38f67022bb48d5647b9a655b46c6846d, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: d0216fda0d489a54c8f0e694825d3b4e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Bukas ay lilipat na sila ng titirhan. Tulungan mo silang lumipat at
+      ibabalik kita sa iyong  panahon na pinanggalingan.
+    speakerName: Talaarawan
+    speakerImage: {fileID: 21300000, guid: 38f67022bb48d5647b9a655b46c6846d, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: d0216fda0d489a54c8f0e694825d3b4e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Teka, paano sila? Yung mga taong aking nakilala at tumulong sakin.
+    speakerName: Player
+    speakerImage: {fileID: 21300000, guid: 38f67022bb48d5647b9a655b46c6846d, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: d0216fda0d489a54c8f0e694825d3b4e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Kailangan mo nang magpaalam sa kanila at sabihin ang totoong lugar
+      na iyong pingalingan.
+    speakerName: Talaarawan
+    speakerImage: {fileID: 21300000, guid: 38f67022bb48d5647b9a655b46c6846d, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: d0216fda0d489a54c8f0e694825d3b4e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Parang hindi ko kaya. Mamimiss ko talaga silang lahat. Pero dapat kayanin
+      ko toh at ng matuto akong magpaalam, dahil eto na ang huling beses na makikita
+      ko sila.
+    speakerName: Player
+    speakerImage: {fileID: 21300000, guid: 38f67022bb48d5647b9a655b46c6846d, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: d0216fda0d489a54c8f0e694825d3b4e, type: 3}
+    itemToShow: {fileID: 0}
+  hasChoices: 1
+  choices:
+  - choiceText: '"Matulog"'
+    choiceEffect: 0
+    targetID: 
+    nextDialogue: {fileID: 11400000, guid: 554409ae3cf811f4c93231b77f6853cb, type: 2}

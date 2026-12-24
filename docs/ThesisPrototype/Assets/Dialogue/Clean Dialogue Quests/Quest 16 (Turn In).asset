@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 004b0589d5e167941807dffc554849de, type: 3}
+  m_Name: Quest 16 (Turn In)
+  m_EditorClassIdentifier: Assembly-CSharp::Dialouge
+  dialogueLines:
+  - sentence: Mahusay! Kailangan ko pa ng tulong mo dahil alam kong ikaw lang ang
+      makakagawa nito.
+    speakerName: Chief
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  hasChoices: 1
+  choices:
+  - choiceText: Naintindihan ko po. Ipagpapatuloy ko po ang pagtulong sa inyo. Ano
+      po ang sunod?
+    choiceEffect: 2
+    targetID: quest_preparation
+    nextDialogue: {fileID: 11400000, guid: 9ebec8e0809542747ba8a8f92ecc41e7, type: 2}

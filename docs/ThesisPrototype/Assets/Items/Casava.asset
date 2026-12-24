@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2e5dec65e597874788821f2a03f8709, type: 3}
+  m_Name: Casava
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  itemID: item_casava
+  itemName: Casava
+  itemDescription: 
+  itemIcon: {fileID: 21300000, guid: bd3da1642c16d9d4280423aea33b76fb, type: 3}
+  maxStackAmount: 99
+  itemPrefab: {fileID: 8461056785759140797, guid: cc70f01af1b5dd84a8c4a281a0fecdb3, type: 3}
+  canBreak: 0
+  maxDurability: 0
+  healAmount: 0
+  hungerAmount: 0
+  itemType: 4
+  cropData: {fileID: 0}
+  buildingData: {fileID: 0}
+  itemDamage: 0
+  projectileDamage: 0
+  isThrowable: 0
+  projectilePrefab: {fileID: 0}
+  launchForceMultiplier: 0
+  itemToLaunch: 

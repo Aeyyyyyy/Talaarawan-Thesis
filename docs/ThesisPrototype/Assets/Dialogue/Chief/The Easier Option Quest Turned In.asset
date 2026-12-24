@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 004b0589d5e167941807dffc554849de, type: 3}
+  m_Name: The Easier Option Quest Turned In
+  m_EditorClassIdentifier: Assembly-CSharp::Dialouge
+  dialogueLines:
+  - sentence: Mabuti! Ngayon ay ilagay mo na ito sa mga lugar kung saan may isda.
+    speakerName: Pinuno
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Puwede ka muna magpahinga. Bukas titignan natin kung may nahuli ka
+      na.
+    speakerName: Pinuno
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  hasChoices: 1
+  choices:
+  - choiceText: Sige po!
+    choiceEffect: 1
+    targetID: quest_harvest_time
+    nextDialogue: {fileID: 0}

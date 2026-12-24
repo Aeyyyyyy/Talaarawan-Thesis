@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf55b726b8b68f9448402b3c772416ed, type: 3}
+  m_Name: Squirrel Tutorial
+  m_EditorClassIdentifier: Assembly-CSharp::Tutorial
+  tutorialID: tutorial_squirrel
+  tutorialLines:
+  - tutorialLine: Squirrels dies easily. However they are agile and getting to close
+      to them will make them run away.
+    lineImage: {fileID: 21300000, guid: b3202986c72082040a949071115bccd0, type: 3}
+  - tutorialLine: You can never catch a squirrel so take advantage of range weapons
+      to kill them before harvesting them.
+    lineImage: {fileID: 21300000, guid: b3202986c72082040a949071115bccd0, type: 3}

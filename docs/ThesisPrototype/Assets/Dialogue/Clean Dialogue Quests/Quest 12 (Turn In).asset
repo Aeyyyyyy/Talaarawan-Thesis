@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 004b0589d5e167941807dffc554849de, type: 3}
+  m_Name: Quest 12 (Turn In)
+  m_EditorClassIdentifier: Assembly-CSharp::Dialouge
+  dialogueLines:
+  - sentence: Mukhang nagiging mahusay ka na sa paghuhuli ah. Maraming salamat sa
+      mga ito!
+    speakerName: Chief
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  hasChoices: 1
+  choices:
+  - choiceText: Naintindihan ko na po ang paggamit ng sapukan. Salamat po sa inyong
+      tiwala sa akin!
+    choiceEffect: 2
+    targetID: quest_the_elusive_ones
+    nextDialogue: {fileID: 11400000, guid: 3c9806e9c1a59a749a2d76f3c867ca59, type: 2}

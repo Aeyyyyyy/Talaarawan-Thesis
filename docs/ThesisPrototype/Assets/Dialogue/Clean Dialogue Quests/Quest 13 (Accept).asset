@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 004b0589d5e167941807dffc554849de, type: 3}
+  m_Name: Quest 13 (Accept)
+  m_EditorClassIdentifier: Assembly-CSharp::Dialouge
+  dialogueLines:
+  - sentence: 'Ang mga patibong sa amin ay importante para hindi na namin kailangang
+      manu-manong manghuli ng mga hayop. '
+    speakerName: Chief
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Siguro ay kumpletuhin mo muna ang mga gamit na kailangan, tapos magpatulong
+      ka kay Tindig kung paano gumawa ng mga patibong.
+    speakerName: Chief
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  hasChoices: 1
+  choices:
+  - choiceText: Opo, sige po. Iipunin ko muna ang mga gamit bago pumunta kay Tindig.
+      Maraming salamat po!
+    choiceEffect: 1
+    targetID: quest_the_elusive_ones
+    nextDialogue: {fileID: 0}

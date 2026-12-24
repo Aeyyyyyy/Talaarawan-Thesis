@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 004b0589d5e167941807dffc554849de, type: 3}
+  m_Name: Get This For Me Quest Turn In
+  m_EditorClassIdentifier: Assembly-CSharp::Dialouge
+  dialogueLines:
+  - sentence: Mabuti pa, pumunta ka kay Tindig para matulungan ka niyang gawin ang
+      bahay mo.
+    speakerName: Pinuno
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Bakit po pala ang liliit ng mga bahay ninyo?
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Kasi palipat-lipat kami ng tirahan. Kailangan naming lumipat kapag
+      paubos na ang mga mapagkukunan namin.
+    speakerName: Pinuno
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Dahil dito, sinisiguro naming wala kaming masyadong gamit para madali
+      naming maiwan ang lugar at makalipat sa iba.
+    speakerName: Pinuno
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  hasChoices: 1
+  choices:
+  - choiceText: Sige po! Salamat po!
+    choiceEffect: 1
+    targetID: quest_new_house
+    nextDialogue: {fileID: 0}

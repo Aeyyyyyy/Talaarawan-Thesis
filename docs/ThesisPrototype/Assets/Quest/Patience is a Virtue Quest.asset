@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7013914f061191a47a86a16b742e84a5, type: 3}
+  m_Name: Patience is a Virtue Quest
+  m_EditorClassIdentifier: Assembly-CSharp::Quest
+  questID: quest_patience_is_a_virtue
+  questTitle: Patience is a Virtue
+  questDescription: 
+  goals:
+  - goalType: 1
+    targetID: item_fish
+    requiredAmount: 5
+    currentAmount: 0
+    questClue: Spear Fish
+    pathingClueID: item_fish
+    findNearestInScene: 1
+    uniqueTargetsMet: []
+  turnInTargetID: npc_chief
+  turnInClue: Report back to "Pinuno"

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 004b0589d5e167941807dffc554849de, type: 3}
+  m_Name: Quest 5 (Turn In)
+  m_EditorClassIdentifier: Assembly-CSharp::Dialouge
+  dialogueLines:
+  - sentence: May tirahan ka na ngayon!
+    speakerName: Chief
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Simple lamang ang aming mga tirahan dahil ginawa ang mga ito para madali
+      naming mailipat kapag kailangan na naming lumipat ng lugar.
+    speakerName: Chief
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  hasChoices: 1
+  choices:
+  - choiceText: Naisip ko po na ito ay isang napakahusay na paraan ng pamumuhay.
+      Salamat po sa pagturo sa akin.
+    choiceEffect: 2
+    targetID: quest_raise_a_roof
+    nextDialogue: {fileID: 0}

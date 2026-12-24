@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 004b0589d5e167941807dffc554849de, type: 3}
+  m_Name: Quest 14 (Turn In)
+  m_EditorClassIdentifier: Assembly-CSharp::Dialouge
+  dialogueLines:
+  - sentence: Ang galing! Ang dami mong nahuli. Alam mo ba na isa ito sa mga paraan
+      namin upang makahuli ng isda?
+    speakerName: Chief
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: ' Sobrang matrabaho kasi kung mano-mano namin itong huhulihin.'
+    speakerName: Chief
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  hasChoices: 1
+  choices:
+  - choiceText: Opo, ang dami nga po! Ang galing ng patibong ninyo, hindi ako napagod
+      ngayon. Salamat po!
+    choiceEffect: 2
+    targetID: quest_harvest_time
+    nextDialogue: {fileID: 11400000, guid: b61c6c1356390e14d8208d08e4f8c1e3, type: 2}

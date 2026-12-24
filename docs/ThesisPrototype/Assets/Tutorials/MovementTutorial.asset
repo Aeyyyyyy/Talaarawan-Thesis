@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf55b726b8b68f9448402b3c772416ed, type: 3}
+  m_Name: MovementTutorial
+  m_EditorClassIdentifier: Assembly-CSharp::Tutorial
+  tutorialID: tutorial_movement
+  tutorialLines:
+  - tutorialLine: You can use W, A, S, D to move.
+    lineImage: {fileID: 21300000, guid: 985fec9dd6a39df4895de55f75029db4, type: 3}
+  - tutorialLine: You can press SPACE to jump
+    lineImage: {fileID: 21300000, guid: d6dd1a90a52184049a6d20d39525dd5c, type: 3}
+  - tutorialLine: You can hold LEFT SHIFT while moving to Run.
+    lineImage: {fileID: 21300000, guid: dfceabdb7f4ea6641aa548638b131345, type: 3}
+  - tutorialLine: The top bar is the HP and bottom bar is hunger.
+    lineImage: {fileID: 21300000, guid: 99b53f1fbeb13854b8242fb46815d0c6, type: 3}
+  - tutorialLine: Running out of hunger or HP will make you pass out and you will
+      wake up the next day.
+    lineImage: {fileID: 21300000, guid: 579cf579fb9f9cb4f9f7ffb221151582, type: 3}
+  - tutorialLine: Staying up too late will also make you pass out and wake up the
+      next day.
+    lineImage: {fileID: 21300000, guid: 579cf579fb9f9cb4f9f7ffb221151582, type: 3}
+  - tutorialLine: Click I to open Invetory. You can move items by holding the item
+      and dragging it.
+    lineImage: {fileID: 21300000, guid: f239f9c51f58fa849a7a7076254549fe, type: 3}
+  - tutorialLine: You can use 1-7 to select items in your item shortcuts.
+    lineImage: {fileID: 21300000, guid: 438133e022f7da14b83b7fb0bfc79310, type: 3}

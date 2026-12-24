@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 004b0589d5e167941807dffc554849de, type: 3}
+  m_Name: Patience is a Virtue Quest Turned In
+  m_EditorClassIdentifier: Assembly-CSharp::Dialouge
+  dialogueLines:
+  - sentence: Mabuti! Kapag nagutom ka, alam mo na kung saan ka puwedeng kumuha ng
+      pagkain.
+    speakerName: Pinuno
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Ngayon naman, ang kailangan mong gawin ay magpagawa ng pana(bow and
+      arrow) kay Tindig. Ang susunod na huhulihin mo ay kayang lumaban, kaya mas
+      mabuting panatilihin mo ang distansya mo rito.
+    speakerName: Pinuno
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  hasChoices: 1
+  choices:
+  - choiceText: Pana(bow and arrow) po? Sige po, pupunta na po ako kay Tindig.
+    choiceEffect: 1
+    targetID: quest_better_range
+    nextDialogue: {fileID: 0}

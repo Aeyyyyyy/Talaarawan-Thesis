@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 004b0589d5e167941807dffc554849de, type: 3}
+  m_Name: Moving Out Quest Finished Cutscene
+  m_EditorClassIdentifier: Assembly-CSharp::Dialouge
+  dialogueLines:
+  - sentence: Salamat naman at nakahanap na tayo ng lugar na pwedeng lipatan ng ating
+      tribo.
+    speakerName: Pinuno
+    speakerImage: {fileID: 21300000, guid: 174abbe64e8074542a007157732ebf0f, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Ngayon, sasabihan ko na ang ating mga katribo na may lilipatan na tayong
+      lugar upang makapaghanda na rin sila sa paglipat.
+    speakerName: Pinuno
+    speakerImage: {fileID: 21300000, guid: 174abbe64e8074542a007157732ebf0f, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Sinabihan na ng pinuno ang buong tribo tungkol sa napiling lugar. Sa
+      loob ng ilang araw, nakapaglipat na ang buong tribo sa bagong lupain.
+    speakerName: 
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Sa ngayon, lahat ng mga katribo ay nagpapahinga, at nagsimula ulit
+      sa pagsulat sa loob ng talaarawan(diary) ang ating bida.
+    speakerName: 
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 21300000, guid: d0216fda0d489a54c8f0e694825d3b4e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Matagal na rin mula nang huli akong magsulat dito. Sa wakas, nakahanap
+      na kami ng mapayapang lupain na matatawag naming tahanan.
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 21300000, guid: dc19e1a867690f34fbd277a38511531a, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Nagulat nga ako na ako yung pinili ng pinuno ng tribo na sumama sa
+      kaniya na maghanap ng lugar na lilipatan naming.
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 21300000, guid: dc19e1a867690f34fbd277a38511531a, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Ngayon ko lang kasi naranasan na magkaroon ng ganitong kabigat na responsibilidad.
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 21300000, guid: dc19e1a867690f34fbd277a38511531a, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Pero kahit ganon man, natutuwa pa rin ako na sobrang taas ng tiwala
+      nila sa akin na ako mismo ang nakapili ng lugar na matitirahan nila sa loob
+      ng mahabang panahon.
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 21300000, guid: dc19e1a867690f34fbd277a38511531a, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Yan lang naman ang gusto kong isulat. Sige na at matutulog na ako.
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 21300000, guid: dc19e1a867690f34fbd277a38511531a, type: 3}
+    itemToShow: {fileID: 0}
+  hasChoices: 1
+  choices:
+  - choiceText: '"Matulog"'
+    choiceEffect: 2
+    targetID: quest_moving_out
+    nextDialogue: {fileID: 11400000, guid: e00f7bdb0eac8ce429eddb17fd42e7a9, type: 2}

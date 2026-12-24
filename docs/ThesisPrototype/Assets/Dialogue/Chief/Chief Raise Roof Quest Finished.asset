@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 004b0589d5e167941807dffc554849de, type: 3}
+  m_Name: Chief Raise Roof Quest Finished
+  m_EditorClassIdentifier: Assembly-CSharp::Dialouge
+  dialogueLines:
+  - sentence: Naitayo mo na?
+    speakerName: Pinuno
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Opo.
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Mabuting magpahinga ka na muna at mukhang pagod ka.
+    speakerName: Pinuno
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: May tanong lang po ako. Bakit parang ang simple at ang liit lang po
+      ng bahay na tinitirhan ninyo?
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Ah, dahil madalas kaming lumipat. Kung mapapansin mo, wala rin kaming
+      masyadong gamit. Minsan nga, kung magkakasya sa isang bahay, ilang pamilya
+      ang magkakasamang nakatira roon.
+    speakerName: Pinuno
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Bakit po kayo palipat-lipat?
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Kinukuha namin ang mga biyaya ng kapaligiran sa isang lugar. Pero kapag
+      malapit nang maubos ang mga biyayang ito, lilipat kami para mabigyan ng pagkakataong
+      dumami ulit ang mga ito.
+    speakerName: Pinuno
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Ahh, ganoon po ba?
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Sige na magpahinga kana. Mukhang madaming pangyayari sa buhay mo sa
+      araw na ito.
+    speakerName: Pinuno
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Mamayang gabi, makisalo ka sa amin habang nagkukuwentuhan kami ng tultul.
+    speakerName: Pinuno
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Sige po, pero ano po ang tultul?
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Ang tultul ay isang kuwentong may halong katatawanan tungkol sa isang
+      tao, pero hindi ito totoong nangyari.
+    speakerName: Pinuno
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Karaniwang ikinukuwento ang tultul ng mga nakatatandang lalaki pagkatapos
+      ng kanilang trabaho.
+    speakerName: Pinuno
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Nagtitipon ang mga katribo sa paligid ng siga upang makinig at makisali
+      sa kuwentuhan.
+    speakerName: Pinuno
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Ah, ganoon po pala! Sige po, sasama po ako mamaya.
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  hasChoices: 1
+  choices:
+  - choiceText: Sige po, magpapahinga na po ako.
+    choiceEffect: 2
+    targetID: quest_raise_a_roof
+    nextDialogue: {fileID: 11400000, guid: 46f3eab1f4a41464ab6c24b79d95bad3, type: 2}

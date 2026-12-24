@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf55b726b8b68f9448402b3c772416ed, type: 3}
+  m_Name: Fishtrap tutorial
+  m_EditorClassIdentifier: Assembly-CSharp::Tutorial
+  tutorialID: tutorial_fishtrap
+  tutorialLines:
+  - tutorialLine: Fishtrap are a very easy way to sscure foods. You can get one by
+      crafting.
+    lineImage: {fileID: 21300000, guid: d84d72c0980751c4e9dda4779be16b9f, type: 3}
+  - tutorialLine: Place them on water and you can harvest them daily to get fishes.
+      Sometimes catches are high sometimes catches are low.
+    lineImage: {fileID: 21300000, guid: d84d72c0980751c4e9dda4779be16b9f, type: 3}
+  - tutorialLine: However sometimes there can also be no catch.
+    lineImage: {fileID: 21300000, guid: d84d72c0980751c4e9dda4779be16b9f, type: 3}

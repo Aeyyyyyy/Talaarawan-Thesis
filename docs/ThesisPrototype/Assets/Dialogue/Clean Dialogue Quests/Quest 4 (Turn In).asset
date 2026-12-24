@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 004b0589d5e167941807dffc554849de, type: 3}
+  m_Name: Quest 4 (Turn In)
+  m_EditorClassIdentifier: Assembly-CSharp::Dialouge
+  dialogueLines:
+  - sentence: ' Mahusay! Nakumpleto mo na ang lahat at handa ka nang itayo ang iyong
+      tirahan.'
+    speakerName: Chief
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  hasChoices: 1
+  choices:
+  - choiceText: Opo. May masisilungan na po ako sa tulong ninyo. Kung inyo pong mairarapatin,
+      hahayo na po ako upang mag-umpisa.
+    choiceEffect: 2
+    targetID: quest_new_house
+    nextDialogue: {fileID: 11400000, guid: ae56f6d8dbf8b9544b4253aefc9c52d8, type: 2}

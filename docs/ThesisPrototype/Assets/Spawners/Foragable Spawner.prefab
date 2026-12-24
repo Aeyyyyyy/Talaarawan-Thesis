@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5993610328551230674
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3253391063785466238}
+  - component: {fileID: 5757931870670640052}
+  - component: {fileID: 1148327165615387363}
+  m_Layer: 0
+  m_Name: Foragable Spawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3253391063785466238
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5993610328551230674}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 715.2, y: 26, z: 2162.8}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &5757931870670640052
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5993610328551230674}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 100, y: 10, z: 100}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1148327165615387363
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5993610328551230674}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5ae95f0be31f0348b1306fc7058e4b8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ForagableSpawn
+  itemPool:
+  - spawnID: item_vine
+    spawnPrefab: {fileID: 160411642373797719, guid: 3ade8261164ef014c9de2127f226166e, type: 3}
+    spawnChance: 30
+  - spawnID: item_rock
+    spawnPrefab: {fileID: 4507974879839943418, guid: 18d81a2eddded614ba7fe9817852b0ba, type: 3}
+    spawnChance: 40
+  - spawnID: item_palm_leaves
+    spawnPrefab: {fileID: 6038658433873578557, guid: fb4ec5ea3e006c646a34ed8042a68950, type: 3}
+    spawnChance: 40
+  - spawnID: item_bamboo
+    spawnPrefab: {fileID: 8489741651340936482, guid: b3bd31fa73e21ad4d98040692ef8182a, type: 3}
+    spawnChance: 25
+  spawnPoint: {fileID: 5757931870670640052}
+  spawnerID: foragable_01
+  maxItemInArea: 50
+  maxAreaCapacity: 50
+  lowAreaCapacity: 20
+  regenRate: 0.5
+  terrainLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  yoffset: 0.5
+  spawnBufferRadius: 2
+  obstacleLayer:
+    serializedVersion: 2
+    m_Bits: 245776
+  virtualItems: []

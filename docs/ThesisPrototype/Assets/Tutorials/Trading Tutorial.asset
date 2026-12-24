@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf55b726b8b68f9448402b3c772416ed, type: 3}
+  m_Name: Trading Tutorial
+  m_EditorClassIdentifier: Assembly-CSharp::Tutorial
+  tutorialID: tutorial_trading
+  tutorialLines:
+  - tutorialLine: You can trade with chinese trader in the game. Using items you
+      have gathered. Simply talk to the trader to start a conversation and trade
+      with him.
+    lineImage: {fileID: 21300000, guid: 51263dff894751f47b5848aec3049631, type: 3}
+  - tutorialLine: Items are traded using Almaciga Sap or Bee's Wax.
+    lineImage: {fileID: 21300000, guid: cc5bf99d3de02ad419ce978c399ed28c, type: 3}
+  - tutorialLine: You can get bees wax and saps by attacking their source with a
+      bamboo container. Doing so will consume the bamboo container.
+    lineImage: {fileID: 21300000, guid: 9ec1b58c7fec1144da89f07243d6bfb1, type: 3}
+  - tutorialLine: You can get bamboo container by crafting it using bamboo.
+    lineImage: {fileID: 21300000, guid: 9ec1b58c7fec1144da89f07243d6bfb1, type: 3}

@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 004b0589d5e167941807dffc554849de, type: 3}
+  m_Name: AfterIntroQuest
+  m_EditorClassIdentifier: Assembly-CSharp::Dialouge
+  dialogueLines:
+  - sentence: Ganoon ba? Sige, kaso wala na kaming puwestong puwede mong tulugan.
+      Puwede ka naman naming gawan, basta makapagbibigay ka ng mga materyales sa
+      amin. Kailangan mo lang ng 3 dahon ng palma(palm leaves), 10 kahoy(wood), at
+      5 kawayan(bamboo).
+    speakerName: Pinuno
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Sa paligid ng ating tribo ay may mga punong puwede mong kuhanan ng
+      kahoy(wood) at mga tumutubong kawayan(bamboo). Mayroon ding mga baging(vine)
+      na nakalaylay mula sa mga puno. May makikita ka ring mga kabute(mushroom) roon
+      na puwede mong pulutin kapag nagugutom ka.
+    speakerName: Pinuno
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Puwede kang lumapit kay Tindig para magpatulong sa paggawa ng bahay.
+      Basta kumpleto ang mga materyales, gagawin niya ito para sa iyo.
+    speakerName: Pinuno
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Kunin mo ang itak na ito. Baka makatulong ito sa iyo.
+    speakerName: Pinuno
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  - sentence: Paalala lang, nak. Huwag mong kalimutang mag-ingat sa pagkuha ng mga
+      biyaya ng kapaligiran. Limitado ang mga ito, kaya kailangan nating siguraduhing
+      hindi tayo kukuha nang sobra.
+    speakerName: Pinuno
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 0}
+    itemToShow: {fileID: 0}
+  hasChoices: 1
+  choices:
+  - choiceText: Sige po! Salamat po!
+    choiceEffect: 1
+    targetID: quest_get_this_for_me
+    nextDialogue: {fileID: 0}

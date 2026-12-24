@@ -1,0 +1,178 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 004b0589d5e167941807dffc554849de, type: 3}
+  m_Name: Farewell Quest Finished
+  m_EditorClassIdentifier: Assembly-CSharp::Dialouge
+  dialogueLines:
+  - sentence: Salamat sa inyong lahat, sa mga alaala at sa pagkakataong ibinigay
+      ninyo sa akin.
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Hindi ko malilimutan ang bawat sandaling pinagsamahan nating lahat.
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Mag-iingat ka at huwag na huwag mo kaming kakalimutan.
+    speakerName: Mayumi
+    speakerImage: {fileID: 21300000, guid: 6fbd000040467b2489e4bda9e03ecc36, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Hindi ko kayo malilimutan, pangako. Kayo ang naging pamilya ko sa panahong
+      nawawala ako.
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Anak, salamat at nakilala ka namin at naging kaibigan mo ang aking
+      anak.
+    speakerName: Nara
+    speakerImage: {fileID: 21300000, guid: a69c9d7431ab7a44c927747941abf1ed, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Huwag po kayong mag-alala, utang ko po sa inyo ang pagtanggap ninyo
+      sa akin nang buong puso.
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Kayo po ng anak nyo ang dahilan kung bakit ako nakasama sa tribong
+      ito.
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Ohh, anak. Kung saan ka man patungo, sana naman madala mo ang lahat
+      ng natutunan mo sa aming tribo.
+    speakerName: Pinuno
+    speakerImage: {fileID: 21300000, guid: 174abbe64e8074542a007157732ebf0f, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Opo, hindi ko po ito sasayangin. Ang bawat aral at pagmamahal na ibinahagi
+      ninyo ay mananatili sa aking puso habambuhay.
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Tandaan mo, anak. Mahal na mahal ka namin, itinuring ka namin na tunay
+      na parte ng aming pamilya at sana naman magkaroon ng panahon na ikaw ay makabisita
+      muli rito sa aming tribo.
+    speakerName: Elder
+    speakerImage: {fileID: 21300000, guid: 2a7be21af94fa8740902c6ff1d53dd42, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Kung may paraan po, asahan ninyong babalik ako ulit. Kung wala naman,
+      makakaasa kayong isasapuso ko ang lahat ng alaala natin.
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Hanggang sa muli. Paalam.
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Hala, naiwan niya ang dala niyang talaarawan. Sino kaya ang puwedeng
+      magtago nito habang hindi pa siya nakakabalik.
+    speakerName: Mayumi
+    speakerImage: {fileID: 21300000, guid: 6fbd000040467b2489e4bda9e03ecc36, type: 3}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Ako na ang bahalang magtago niyan. At kung sakaling mawala man ako
+      bago siya muling dumating, ipapasa ko ito sa aking pamilya hanggat mabalik
+      ang talaarawang ito sa kaniya.
+    speakerName: Elder
+    speakerImage: {fileID: 21300000, guid: 2a7be21af94fa8740902c6ff1d53dd42, type: 3}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Lumipas ang maraming taon. Si {Playername} ay lumaki na.
+    speakerName: 
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 22622716ce5ae864ebbea4fc34507c47, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 9dbbfe3206fc4ae448dd7e5665670e2e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Dahil sa kanyang naranasan sa tribo ng Batak, ginawa niya itong inspirasyon
+      at naging guro siya na nagtuturo sa mga batang elementarya.
+    speakerName: 
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 22622716ce5ae864ebbea4fc34507c47, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 9dbbfe3206fc4ae448dd7e5665670e2e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Alam ninyo ba na may isang sayaw ang mga Batak na ginagawa ng isang
+      magsasaka at ng kaniyang pamilya?
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 22622716ce5ae864ebbea4fc34507c47, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 9dbbfe3206fc4ae448dd7e5665670e2e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Upang humingi ng tulong sa mga diwata para sa magandang ani.
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 22622716ce5ae864ebbea4fc34507c47, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 9dbbfe3206fc4ae448dd7e5665670e2e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Ginagawa rin nila ang sayaw na ito tuwing lugu, o bago at pagkatapos
+      nilang mangisda.
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 22622716ce5ae864ebbea4fc34507c47, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 9dbbfe3206fc4ae448dd7e5665670e2e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Ang tawag dito ay tarek. Bago nila ito isayaw, naghahanda muna sila
+      ng handog na pagkain o hayop na inilalagay sa isang altar.
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 22622716ce5ae864ebbea4fc34507c47, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 9dbbfe3206fc4ae448dd7e5665670e2e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Ang mga babaylan ang nagsasagawa ng sayaw na ito.
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 22622716ce5ae864ebbea4fc34507c47, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 9dbbfe3206fc4ae448dd7e5665670e2e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Hindi sumasayaw ang mga kababaihan, ngunit pamilyar sila sa sayaw na
+      ito.
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 22622716ce5ae864ebbea4fc34507c47, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 9dbbfe3206fc4ae448dd7e5665670e2e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: "Ang kanyang itinuturo ay tungkol sa iba\u2019t ibang kultura na makikita
+      sa Pilipinas, lalo na sa Batak."
+    speakerName: 
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 22622716ce5ae864ebbea4fc34507c47, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 9dbbfe3206fc4ae448dd7e5665670e2e, type: 3}
+    itemToShow: {fileID: 0}
+  hasChoices: 1
+  choices:
+  - choiceText: Hanggang dito nalang, salamat sa paglalaro. Paalam!
+    choiceEffect: 7
+    targetID: 
+    nextDialogue: {fileID: 0}

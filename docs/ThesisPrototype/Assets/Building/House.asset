@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4d91dd44039f4a439a2c084a0f72bd2, type: 3}
+  m_Name: House
+  m_EditorClassIdentifier: Assembly-CSharp::BuildingData
+  structureName: House
+  ghostPrefab: {fileID: 1530356695528563486, guid: b4aa37e5997c65f47ba09ed4dc6c72f6, type: 3}
+  structurePrefab: {fileID: 3688457665837407301, guid: dcccb6d3c308afb428c591b18d4e6968, type: 3}
+  isDismantable: 0
+  allowedLayers:
+    serializedVersion: 2
+    m_Bits: 256
+  itemID: item_house

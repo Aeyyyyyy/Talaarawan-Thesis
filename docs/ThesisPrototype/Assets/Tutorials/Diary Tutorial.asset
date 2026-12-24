@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf55b726b8b68f9448402b3c772416ed, type: 3}
+  m_Name: Diary Tutorial
+  m_EditorClassIdentifier: Assembly-CSharp::Tutorial
+  tutorialID: tutorial_diary
+  tutorialLines:
+  - tutorialLine: Diary keeps record of a lot of things. You can press TAB to open
+      your diary. Swipe left or right to navigate or click the page on content page.
+    lineImage: {fileID: 21300000, guid: a426c0e36ad7ab341aed771e5b673992, type: 3}
+  - tutorialLine: On the diary you can save your progress by clicking a save slot.
+    lineImage: {fileID: 21300000, guid: bcb351343fc90f840ba9d8a5497b4362, type: 3}
+  - tutorialLine: You can also record objects in the world by first time seeing it.
+    lineImage: {fileID: 21300000, guid: ce81c24c66b383b4f869cf978d05c044, type: 3}
+  - tutorialLine: Records will be saved in the diary and you can click the record
+      the zoom in and look at the image.
+    lineImage: {fileID: 21300000, guid: 353b575f08a2f0f48862420374419162, type: 3}

@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 004b0589d5e167941807dffc554849de, type: 3}
+  m_Name: Trade Boat Arrived Cutscene
+  m_EditorClassIdentifier: Assembly-CSharp::Dialouge
+  dialogueLines:
+  - sentence: Magandang umaga sa inyo! Tingnan mo ang aming mga paninda. Mayroon
+      akong ibat-ibang kagamitan na siguradong magugustuhan ninyo. Ikaw dyan, dalaga,
+      mayroon ka bang nagugustuhan sa aking mga paninda?
+    speakerName: Tsino
+    speakerImage: {fileID: 21300000, guid: 6e2ca0fa65f54d4458f09b247b797742, type: 3}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 21300000, guid: 30ef6f72a83ad574994cf663e01f05ff, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Ayun! Meron akong nakikitang mga bakal dyan sa mga dala mo. Ano po
+      bang gusto ninyong gamit na puwedeng ipagpalit dyan?
+    speakerName: Player
+    speakerImage: {fileID: 21300000, guid: 6e2ca0fa65f54d4458f09b247b797742, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 30ef6f72a83ad574994cf663e01f05ff, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Sa halip na ginto o pilak, mas kailangan ko sana ng dagta(resin) o
+      pulot(honey). May mga gamit akong dala na maaari kong ipagpalit sa mga ito.
+    speakerName: Tsino
+    speakerImage: {fileID: 21300000, guid: 6e2ca0fa65f54d4458f09b247b797742, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 30ef6f72a83ad574994cf663e01f05ff, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Sige po, at sana kung puwede po, pakitago naman po ang mga bakal na
+      iyan habang hindi ko pa 'yan nabibili.
+    speakerName: Player
+    speakerImage: {fileID: 21300000, guid: 6e2ca0fa65f54d4458f09b247b797742, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 30ef6f72a83ad574994cf663e01f05ff, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Walang problema, anak. Itatabi ko ang mga bakal na ito para sa iyo.
+      Siguraduhin mo lang na makakabalik ka agad dala ang mga ani.
+    speakerName: Tsino
+    speakerImage: {fileID: 21300000, guid: 6e2ca0fa65f54d4458f09b247b797742, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 30ef6f72a83ad574994cf663e01f05ff, type: 3}
+    itemToShow: {fileID: 0}
+  hasChoices: 0
+  choices: []

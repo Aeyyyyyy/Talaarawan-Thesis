@@ -1,0 +1,296 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 004b0589d5e167941807dffc554849de, type: 3}
+  m_Name: IntroCutscene
+  m_EditorClassIdentifier: Assembly-CSharp::Dialouge
+  dialogueLines:
+  - sentence: Ring... Ring... Ring...
+    speakerName: Phone
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 21300000, guid: effb42e6e267e5545b2c5c291c91b659, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Ano ba naman yan, ang ingay! Kanino bang cellphone yun? Tunog nang
+      tunog!
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 9fa640af339ffd74ea3bb9dd5d7c6437, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: effb42e6e267e5545b2c5c291c91b659, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: "Ahh\u2026 Cellphone lang pala ni mama. Ma! Kunin mo nga \u2018yung
+      cellphone mo rito, kanina pa \u2018yan tumutunog!"
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 9fa640af339ffd74ea3bb9dd5d7c6437, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: f654118f258b16349889b67d06382b0e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Hay naku! Kung ibinigay mo nalang sana sa akin, kanina mo pa pala naririnig
+      na tumutunog.
+    speakerName: Nanay
+    speakerImage: {fileID: 21300000, guid: cf9794555ed01074aae1e5279f44dfc1, type: 3}
+    playerImage: {fileID: 21300000, guid: 9fa640af339ffd74ea3bb9dd5d7c6437, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: f654118f258b16349889b67d06382b0e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: 'Dapat kasi di mo nalang iniwan. '
+    speakerName: Player
+    speakerImage: {fileID: 21300000, guid: cf9794555ed01074aae1e5279f44dfc1, type: 3}
+    playerImage: {fileID: 21300000, guid: 9fa640af339ffd74ea3bb9dd5d7c6437, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: f654118f258b16349889b67d06382b0e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Manahimik ka na nga lang! Sasagutin ko lang yung lolo mo, kanina pa
+      pala tumatawag.
+    speakerName: Nanay
+    speakerImage: {fileID: 21300000, guid: cf9794555ed01074aae1e5279f44dfc1, type: 3}
+    playerImage: {fileID: 21300000, guid: 9fa640af339ffd74ea3bb9dd5d7c6437, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: f654118f258b16349889b67d06382b0e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Nak, wag kang mahihinaan ng loob, pero kinuha na ng Diyos ang mama
+      mo.
+    speakerName: Lolo
+    speakerImage: {fileID: 21300000, guid: d15deef501e2a3644ba61eacb56dbe28, type: 3}
+    playerImage: {fileID: 21300000, guid: b15c345323cb75146ab82de664aceeb6, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 05ed4772a45dd6a4d9694982128429e0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Pa, ano ba ang nangyari? Noong huli kang tumawag sabi mo maayos lang
+      kayo. Sabi mo wala naman kayong sakit dalawa.
+    speakerName: Nanay
+    speakerImage: {fileID: 21300000, guid: d15deef501e2a3644ba61eacb56dbe28, type: 3}
+    playerImage: {fileID: 21300000, guid: b15c345323cb75146ab82de664aceeb6, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 05ed4772a45dd6a4d9694982128429e0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: "Oo nga, \u2018nak. Parehas naman kaming nasa maayos na kalagayan ng
+      mama mo. Sadyang inabutan na lang talaga sya ng panahon. Alam mo naman na matanda
+      na kami ng mama mo."
+    speakerName: Lolo
+    speakerImage: {fileID: 21300000, guid: d15deef501e2a3644ba61eacb56dbe28, type: 3}
+    playerImage: {fileID: 21300000, guid: b15c345323cb75146ab82de664aceeb6, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 05ed4772a45dd6a4d9694982128429e0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: 'Pa, pupunta kami riyan sa Pilipinas, sa Palawan para sa libing ni
+      mama. '
+    speakerName: Nanay
+    speakerImage: {fileID: 21300000, guid: d15deef501e2a3644ba61eacb56dbe28, type: 3}
+    playerImage: {fileID: 21300000, guid: b15c345323cb75146ab82de664aceeb6, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 05ed4772a45dd6a4d9694982128429e0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: "Sige lang, anak. Alam ko naman na \u2018yan ang sasabihin mo. Nakapaglinis
+      na nga ako ng kuwarto rito sa bahay para hindi na kayo mag-hotel pa."
+    speakerName: Lolo
+    speakerImage: {fileID: 21300000, guid: d15deef501e2a3644ba61eacb56dbe28, type: 3}
+    playerImage: {fileID: 21300000, guid: b15c345323cb75146ab82de664aceeb6, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 05ed4772a45dd6a4d9694982128429e0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Salamat, Pa. Sasabihan ko lang yung asawa at anak ko, para makapaghanda
+      na kami sa pag alis.
+    speakerName: Nanay
+    speakerImage: {fileID: 21300000, guid: d15deef501e2a3644ba61eacb56dbe28, type: 3}
+    playerImage: {fileID: 21300000, guid: b15c345323cb75146ab82de664aceeb6, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 05ed4772a45dd6a4d9694982128429e0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Mag-ingat kayo sa byahe papunta rito, anak. Ibababa ko na rin ang telepono.
+      Bye. Ingat ulit.
+    speakerName: Lolo
+    speakerImage: {fileID: 21300000, guid: d15deef501e2a3644ba61eacb56dbe28, type: 3}
+    playerImage: {fileID: 21300000, guid: b15c345323cb75146ab82de664aceeb6, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 05ed4772a45dd6a4d9694982128429e0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Bye po, Pa.
+    speakerName: Nanay
+    speakerImage: {fileID: 21300000, guid: d15deef501e2a3644ba61eacb56dbe28, type: 3}
+    playerImage: {fileID: 21300000, guid: b15c345323cb75146ab82de664aceeb6, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 05ed4772a45dd6a4d9694982128429e0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Nak, pupunta tayo ng Pilipinas sa, Palawan. Yung Lolo mo tumawag kanina.
+      Wala na raw ang lola mo.
+    speakerName: Nanay
+    speakerImage: {fileID: 21300000, guid: b15c345323cb75146ab82de664aceeb6, type: 3}
+    playerImage: {fileID: 21300000, guid: 80a72bde18f2729458ceab89b57a5a11, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: f654118f258b16349889b67d06382b0e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Ayoko nga! Dati nung pumunta tayo doon, ang dumi at ang ingay. Mas
+      gusto ko na lang na hindi na sumama. Kayong dalawa nalang ni papa.
+    speakerName: Player
+    speakerImage: {fileID: 21300000, guid: b15c345323cb75146ab82de664aceeb6, type: 3}
+    playerImage: {fileID: 21300000, guid: 9fa640af339ffd74ea3bb9dd5d7c6437, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: f654118f258b16349889b67d06382b0e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Hindi mo ba ako naintindihan? Sarili mo lang ba ang iniisip mo? Namatay
+      na ang lola mo! Namatay na and nanay ko! Tapos ayaw mong sumama dahil nadudumihan
+      at naiingayan ka?!
+    speakerName: Nanay
+    speakerImage: {fileID: 21300000, guid: cf9794555ed01074aae1e5279f44dfc1, type: 3}
+    playerImage: {fileID: 21300000, guid: 9fa640af339ffd74ea3bb9dd5d7c6437, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: f654118f258b16349889b67d06382b0e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Sorry po, Ma. Sasama na po ako.
+    speakerName: Player
+    speakerImage: {fileID: 21300000, guid: b15c345323cb75146ab82de664aceeb6, type: 3}
+    playerImage: {fileID: 21300000, guid: 80a72bde18f2729458ceab89b57a5a11, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: f654118f258b16349889b67d06382b0e, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Kinabukasan, matapos silang mag impake at ayusin ang kanilang passport,
+      sumakay na agad sila sa eroplano papuntang Pilipinas upang bisitahin si Lolo.
+    speakerName: 
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 21300000, guid: aad1e73f80a8f6a48a26a178d4a4d866, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Nak, mabuti naman at nakapunta kayo ng maayos.
+    speakerName: Lolo
+    speakerImage: {fileID: 21300000, guid: d15deef501e2a3644ba61eacb56dbe28, type: 3}
+    playerImage: {fileID: 21300000, guid: b15c345323cb75146ab82de664aceeb6, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: a1fe01cbebce37649b3263c4589a8a4f, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Wala naman pong naging problema, Pa. Natagalan lang kami maghanap ng
+      taxi mula airport papunta rito sa bahay.
+    speakerName: Nanay
+    speakerImage: {fileID: 21300000, guid: d15deef501e2a3644ba61eacb56dbe28, type: 3}
+    playerImage: {fileID: 21300000, guid: b15c345323cb75146ab82de664aceeb6, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: a1fe01cbebce37649b3263c4589a8a4f, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Nak, tignan mo muna ang nanay mo. kakausapin ko lang ang aking apo.
+    speakerName: Lolo
+    speakerImage: {fileID: 21300000, guid: d15deef501e2a3644ba61eacb56dbe28, type: 3}
+    playerImage: {fileID: 21300000, guid: b15c345323cb75146ab82de664aceeb6, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: a1fe01cbebce37649b3263c4589a8a4f, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Opo, Pa. yun din naman ang dahilan kung bakit po kami pumunta rito.
+    speakerName: Nanay
+    speakerImage: {fileID: 21300000, guid: d15deef501e2a3644ba61eacb56dbe28, type: 3}
+    playerImage: {fileID: 21300000, guid: b15c345323cb75146ab82de664aceeb6, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: a1fe01cbebce37649b3263c4589a8a4f, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Kamusta po Lolo? Sabi ni mama na gusto nyo po daw ako makausap?
+    speakerName: Player
+    speakerImage: {fileID: 21300000, guid: d15deef501e2a3644ba61eacb56dbe28, type: 3}
+    playerImage: {fileID: 21300000, guid: 80a72bde18f2729458ceab89b57a5a11, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: a1fe01cbebce37649b3263c4589a8a4f, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: "Oo, apo. may ipinabibigay kasi sayo yung lola mo bago siya pumanaw.
+      Eto ang kanyang \r\ntalaarawan(diary). Gusto niya na ikaw na ang susunod na
+      gumamit nito."
+    speakerName: Lolo
+    speakerImage: {fileID: 21300000, guid: d15deef501e2a3644ba61eacb56dbe28, type: 3}
+    playerImage: {fileID: 21300000, guid: 80a72bde18f2729458ceab89b57a5a11, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: a1fe01cbebce37649b3263c4589a8a4f, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Salamat po lolo. Tyaka po pala, nasaan po ba yung kuwarto namin ni
+      mama? Napagod po kasi ako sa byahe. Magpapahinga lang po muna sana ako.
+    speakerName: Player
+    speakerImage: {fileID: 21300000, guid: d15deef501e2a3644ba61eacb56dbe28, type: 3}
+    playerImage: {fileID: 21300000, guid: 80a72bde18f2729458ceab89b57a5a11, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: a1fe01cbebce37649b3263c4589a8a4f, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Umakyat ka lang sa hagdan sa may gilid. Ang malaking kuwarto sa taas,
+      iyon yung para sainyo ng mama mo.
+    speakerName: Lolo
+    speakerImage: {fileID: 21300000, guid: d15deef501e2a3644ba61eacb56dbe28, type: 3}
+    playerImage: {fileID: 21300000, guid: 80a72bde18f2729458ceab89b57a5a11, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: a1fe01cbebce37649b3263c4589a8a4f, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Salamat po, Lolo. Aakyat na po muna ako para magpahinga.
+    speakerName: Player
+    speakerImage: {fileID: 21300000, guid: d15deef501e2a3644ba61eacb56dbe28, type: 3}
+    playerImage: {fileID: 21300000, guid: 80a72bde18f2729458ceab89b57a5a11, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: a1fe01cbebce37649b3263c4589a8a4f, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Sige lang, Apo. magingat sa pag akyat ah. Huwag tatakbo.
+    speakerName: Lolo
+    speakerImage: {fileID: 21300000, guid: d15deef501e2a3644ba61eacb56dbe28, type: 3}
+    playerImage: {fileID: 21300000, guid: 80a72bde18f2729458ceab89b57a5a11, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: a1fe01cbebce37649b3263c4589a8a4f, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Ano kaya ang meron sa talaarawan(diary) na ito? Bakit gusto ni lola
+      na ibigay ito sakin?
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 80a72bde18f2729458ceab89b57a5a11, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 46db865d6dc2c7b42b2a6a46d64c25ab, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Hala! Anong nangyayari? Bakit umiilaw ito? Mama! Lolo! Tulong! Aahh!
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 80a72bde18f2729458ceab89b57a5a11, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: c2c2ff0684a0627449001a5e0bd4c259, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Ugh! Anong nangyari? Nasaan ako? Parang may tao roon, tawagin ko nga.
+      Hoy! Hoy! Naririnig mo ba ako? Anong lugar ito?
+    speakerName: Player
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 80a72bde18f2729458ceab89b57a5a11, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 5a4c6a6e5fa34b94e8da33402d03a5c7, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: May batang lumapit dahil sa iyong pagsisigaw
+    speakerName: 
+    speakerImage: {fileID: 0}
+    playerImage: {fileID: 21300000, guid: 80a72bde18f2729458ceab89b57a5a11, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 5a4c6a6e5fa34b94e8da33402d03a5c7, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Sino ka po? Bakit parang ngayon lang kita nakita sa tribo namin, at
+      bakit kakaiba ang iyong suot na damit?
+    speakerName: Bata
+    speakerImage: {fileID: 21300000, guid: 6fbd000040467b2489e4bda9e03ecc36, type: 3}
+    playerImage: {fileID: 21300000, guid: 80a72bde18f2729458ceab89b57a5a11, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 5a4c6a6e5fa34b94e8da33402d03a5c7, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Ako si {Playername}. Hindi ko rin alam kung bakit ako napunta sa tribo
+      nyo. Nagbabasa lang naman ako ng talaarawan(diary) na binigay ng lolo ko, tapos
+      biglang napunta nalang ako rito.
+    speakerName: Player
+    speakerImage: {fileID: 21300000, guid: 6fbd000040467b2489e4bda9e03ecc36, type: 3}
+    playerImage: {fileID: 21300000, guid: 80a72bde18f2729458ceab89b57a5a11, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 5a4c6a6e5fa34b94e8da33402d03a5c7, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Talaarawan(diary)? Ano po iyon?
+    speakerName: Bata
+    speakerImage: {fileID: 21300000, guid: 6fbd000040467b2489e4bda9e03ecc36, type: 3}
+    playerImage: {fileID: 21300000, guid: 80a72bde18f2729458ceab89b57a5a11, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 5a4c6a6e5fa34b94e8da33402d03a5c7, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Ah, basta. Tsaka nasaan ba ang magulang mo bakit mag isa ka lang dito
+      sa gitna ng kagubatan?
+    speakerName: Player
+    speakerImage: {fileID: 21300000, guid: 6fbd000040467b2489e4bda9e03ecc36, type: 3}
+    playerImage: {fileID: 21300000, guid: 80a72bde18f2729458ceab89b57a5a11, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 5a4c6a6e5fa34b94e8da33402d03a5c7, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Mula sa malayo, tinawag ng nanay ng bata na umuwi na dahil masyadong
+      delikado sa gubat.
+    speakerName: 
+    speakerImage: {fileID: 21300000, guid: 6fbd000040467b2489e4bda9e03ecc36, type: 3}
+    playerImage: {fileID: 21300000, guid: 80a72bde18f2729458ceab89b57a5a11, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 5a4c6a6e5fa34b94e8da33402d03a5c7, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Ayun, sakto. Pagtanong mo sakin niyan ay tinawag ako ng aking nanay.
+      Tara, sumama ka sa akin. Mahirap na mag isa ka lang rito. Baka may mangyari
+      pa sayo.
+    speakerName: Bata
+    speakerImage: {fileID: 21300000, guid: 6fbd000040467b2489e4bda9e03ecc36, type: 3}
+    playerImage: {fileID: 21300000, guid: 80a72bde18f2729458ceab89b57a5a11, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 5a4c6a6e5fa34b94e8da33402d03a5c7, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: 'Sige, wala rin naman akong ibang mapupuntahan. '
+    speakerName: Player
+    speakerImage: {fileID: 21300000, guid: 6fbd000040467b2489e4bda9e03ecc36, type: 3}
+    playerImage: {fileID: 21300000, guid: 80a72bde18f2729458ceab89b57a5a11, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: 5a4c6a6e5fa34b94e8da33402d03a5c7, type: 3}
+    itemToShow: {fileID: 0}
+  hasChoices: 1
+  choices:
+  - choiceText: Saglit lang
+    choiceEffect: 1
+    targetID: minor_quest_where_we_goin
+    nextDialogue: {fileID: 0}
+  - choiceText: Hintayin mo ko
+    choiceEffect: 1
+    targetID: minor_quest_where_we_goin
+    nextDialogue: {fileID: 0}

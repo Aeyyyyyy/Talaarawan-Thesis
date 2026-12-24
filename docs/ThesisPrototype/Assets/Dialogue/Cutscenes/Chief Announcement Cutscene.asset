@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 004b0589d5e167941807dffc554849de, type: 3}
+  m_Name: Chief Announcement Cutscene
+  m_EditorClassIdentifier: Assembly-CSharp::Dialouge
+  dialogueLines:
+  - sentence: Mga kasama, oras na naman para sa susunod nating paglalakbay. Tulad
+      ng inaasahan natin, paubos na ang mga pinagkukunan natin ng pagkain at materyales
+      dito sa kasalukuyan nating pwesto.
+    speakerName: Pinuno
+    speakerImage: {fileID: 21300000, guid: 174abbe64e8074542a007157732ebf0f, type: 3}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Kaya simulan na nating mag-impake at maghanda. Sa mga susunod na araw,
+      lilipat tayo sa mas saganang lugar, gaya ng palagi nating ginagawa.
+    speakerName: Pinuno
+    speakerImage: {fileID: 21300000, guid: 174abbe64e8074542a007157732ebf0f, type: 3}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Anak, kailangan ko ang tulong mo. Samahan mo sana ako sa paghanap ng
+      bagong lugar na puwedeng tirahan ng ating tribo.
+    speakerName: Pinuno
+    speakerImage: {fileID: 21300000, guid: 174abbe64e8074542a007157732ebf0f, type: 3}
+    playerImage: {fileID: 0}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Ako po? Bakit po ako? Hindi naman po sa kinukuwestion ko kayo pero
+      hindi po ako sigurado kung kakayanin ko ang responsibilidad na ito.
+    speakerName: Player
+    speakerImage: {fileID: 21300000, guid: 174abbe64e8074542a007157732ebf0f, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: 'Anak, ang galing ng ipinapakita mo nitong mga nakaraang araw. Tulungan
+      mo sana ako sa susunod nating hakbang para mas mapabuti ang ating pamayanan. '
+    speakerName: Pinuno
+    speakerImage: {fileID: 21300000, guid: 174abbe64e8074542a007157732ebf0f, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Medyo matrabaho ito, pero alam ko namang kayang-kaya natin ito.
+    speakerName: Pinuno
+    speakerImage: {fileID: 21300000, guid: 174abbe64e8074542a007157732ebf0f, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Walang problema po. Tutulungan ko po kayo. Maayos ninyo akong pinatuloy
+      noong unang dating ko, kaya maliit na bagay lang ito para makabawi ako sa inyo.
+      Sanay na po ako sa mga ganitong gawain.
+    speakerName: Player
+    speakerImage: {fileID: 21300000, guid: 174abbe64e8074542a007157732ebf0f, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  - sentence: Bago ang lahat kailangan ko muna ang tulong mo para maghanda para sa
+      paglipat.
+    speakerName: Pinuno
+    speakerImage: {fileID: 21300000, guid: 174abbe64e8074542a007157732ebf0f, type: 3}
+    playerImage: {fileID: 21300000, guid: 91e76a009cbbac64e9bcad968767253c, type: 3}
+    backgroundOverride: {fileID: 21300000, guid: e494045f5029b904da5de11cd04627b0, type: 3}
+    itemToShow: {fileID: 0}
+  hasChoices: 1
+  choices:
+  - choiceText: Sige po! Ako na po ang bahala!
+    choiceEffect: 1
+    targetID: quest_preparation
+    nextDialogue: {fileID: 0}

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2e5dec65e597874788821f2a03f8709, type: 3}
+  m_Name: Almaciga Sap
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  itemID: item_almaciga_sap
+  itemName: Almaciga Sap
+  itemDescription: Sap from Almaciga tree often used for trading with Chinese traders.
+  itemIcon: {fileID: 21300000, guid: 159a0c17b8166a748981dd15c1141fcd, type: 3}
+  maxStackAmount: 99
+  itemPrefab: {fileID: 4245750487789272963, guid: 40fc7ded62d87084aa1b850097739468, type: 3}
+  canBreak: 0
+  maxDurability: 0
+  healAmount: 0
+  hungerAmount: 0
+  itemType: 4
+  cropData: {fileID: 0}
+  buildingData: {fileID: 0}
+  itemDamage: 0
+  projectileDamage: 0
+  isThrowable: 0
+  projectilePrefab: {fileID: 0}
+  launchForceMultiplier: 0
+  itemToLaunch: 
