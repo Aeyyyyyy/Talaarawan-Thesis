@@ -22,3 +22,9 @@ A 3D Unity educational/simulation project engineered with a focus on decoupled e
 * **Initialization & Lifecycle Safety:** Guard singletons against post-`Destroy` execution, clear static references on teardown, avoid double readiness registration in `ItemDatabase`, and guard `Camera.main` / `terrainData` / `ProgressionManager` accesses.
 * **Decoupling:** Route direct singleton calls in `ChoicesSlot` choice effects through `EventHub` where appropriate.
 * **Allocation, Art & Simulation Polish:** Reuse scratch buffers in `GPUInstanceTreesManager.Update()`, restore pool parent transforms on return, replace full `virtualTrees` wipes during scarcity updates with incremental state deltas, evaluate squared-distance checks if scale grows, and pair instancing with mesh decimation/LODs post-defense.
+
+## Team & Responsibilities
+- **Garrate, Aey** — [Sole Programmer & Core Backend Developer]
+- **Calagues, John Bernard** — [3D Assets / Environment / Content Creation / Animation]
+- **Barce, John Isaac** — [Narrative / Dialogue / Research / 3D Assets / Documentation, Animation]
+- **Teammate 4** — [UI/UX / 2D Assets / Creative Direction / Narrative]
