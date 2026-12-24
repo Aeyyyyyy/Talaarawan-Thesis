@@ -24,7 +24,7 @@ A 3D Unity educational/simulation project engineered with a focus on decoupled e
 * **Allocation, Art & Simulation Polish:** Reuse scratch buffers in `GPUInstanceTreesManager.Update()`, restore pool parent transforms on return, replace full `virtualTrees` wipes during scarcity updates with incremental state deltas, evaluate squared-distance checks if scale grows, and pair instancing with mesh decimation/LODs post-defense.
 
 ## Team & Responsibilities
-- **Garrate, Aey** — [Sole Programmer & Core Backend Developer]
-- **JB** — [3D Assets / Environment / Content Creation / Animation]
-- **Joseph** — [Narrative / Dialogue / Research / 3D Assets / Documentation / Animation]
-- **Eris** — [UI/UX / 2D Assets / Creative Direction / Narrative / Documentation]
+- **Garrate, Aey** — Sole Programmer & Core Backend Developer
+- **JB** — 3D Assets / Environment / Content Creation / Animation
+- **Joseph** — Narrative / Dialogue / Research / 3D Assets / Documentation / Animation
+- **Eris** — UI/UX / 2D Assets / Creative Direction / Narrative / Documentation
